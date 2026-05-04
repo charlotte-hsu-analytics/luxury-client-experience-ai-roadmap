@@ -1,0 +1,65 @@
+feature,importance
+rfm_score,0.14963130853849824
+engagement_score,0.1138987649384353
+client_value_score,0.09634840841414267
+last_purchase_days,0.07928436180029413
+lifetime_spend,0.05748054120661797
+purchase_frequency_12m,0.05005389525934441
+high_value_client_flag,0.04684481260884446
+recency_score,0.04384292730515138
+client_tier_New,0.042127597438541615
+frequency_score,0.04085890415068652
+total_spend_12m,0.03968890995988143
+clienteling_touchpoints_90d,0.025319851300748715
+boutique_visits_12m,0.021869573393641494
+monetary_score,0.02033997848060835
+relationship_tenure_years,0.01970479011729593
+client_tier_VIP,0.016575728215336264
+appointment_count_12m,0.015851849868865366
+average_order_value,0.013806883959658183
+email_open_rate,0.013352593559292017
+client_segment_New Client,0.01261538800664789
+client_tier_Core,0.011144860609441672
+online_visits_90d,0.0074571793981707355
+client_tier_High Potential,0.007205644338698321
+advisor_follow_up_flag,0.005686435393944596
+client_segment_Low-Engagement Client,0.004960891324617852
+categories_purchased,0.004930587007850153
+event_attendance_12m,0.004413965191762682
+client_segment_VIP Loyalist,0.0041138405381847525
+preferred_channel_Omnichannel,0.003758271940790721
+client_segment_Core Client,0.003343725397831829
+primary_division_Fragrance & Beauty,0.0026195676882042242
+strategic_division_opportunity_Scale Opportunity,0.002334007893347762
+preferred_channel_Boutique,0.0018650437332572807
+preferred_channel_Online,0.0016201289771861672
+city_New York,0.0013730554759653175
+client_segment_Beauty-First Client,0.0013468188741909454
+primary_division_Fashion,0.001258031829013166
+strategic_division_opportunity_Medium Strategic Value,0.0011452556557262207
+acquisition_channel_Boutique Walk-In,0.0007774163196672583
+age_group_35-44,0.0007711775238150571
+acquisition_channel_Social Media,0.0007603318458575575
+age_group_25-34,0.0007245355685240514
+client_tier_Top Client,0.0006945982606272636
+client_segment_Fashion-First Client,0.0006862788828344647
+acquisition_channel_Online Search,0.0006583281776787184
+age_group_45-54,0.0005756530065629282
+strategic_division_opportunity_High Strategic Value,0.0005072374906415306
+city_Los Angeles,0.00048384765271602124
+client_segment_At-Risk VIP,0.0003604156310259568
+age_group_55-64,0.0003472207035659264
+acquisition_channel_Referral,0.00034338988884065384
+city_Miami,0.0003386568668748244
+primary_division_Watches & Fine Jewelry,0.00033419988360986326
+acquisition_channel_Event,0.0003224383557029303
+client_segment_WFJ Opportunity Client,0.0003119694621212211
+acquisition_channel_Email Campaign,0.00022345579478635037
+city_Chicago,0.00018113645064608597
+city_Dallas,0.00016361446146107987
+age_group_65+,0.00012663978522467722
+city_Boston,0.00010924989420884045
+age_group_18-24,6.617366851822018e-05
+city_San Francisco,4.8366911921262676e-05
+city_Washington DC,9.287721850546923e-06
+client_segment_High-Potential Client,0.0
