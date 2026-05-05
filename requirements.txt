@@ -1,5 +1,5 @@
-numpy
-pandas
-scikit-learn
-plotly
 streamlit
+pandas
+plotly
+numpy
+scikit-learn
